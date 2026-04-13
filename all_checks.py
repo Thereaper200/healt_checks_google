@@ -15,6 +15,6 @@ def main():
 	    print("Disk Full.")
 	    sys.exit(1)
 	print("Everything ok.")
-    sys.exit(0)
+	sys.exit(0)
 
 main()
